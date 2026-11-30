@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T18:57:42.793Z",
-  "count": 12,
+  "updated_at": "2026-11-30T23:51:35.854Z",
+  "count": 15,
   "filters": {
     "remoteOnly": false,
     "keywords": [
@@ -68,21 +68,21 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-junior-data-ai-engineer-finance-amsterdam-39987",
-      "title": "Junior Data & AI Engineer (Finance)",
-      "company": "Prosus",
-      "url": "https://www.arbeitnow.nl/jobs/companies/prosus/junior-data-ai-engineer-finance-amsterdam-39987",
-      "location": "Amsterdam",
+      "id": "arbeitnow-backend-developer-ai-trainer-netherlands-amsterdam-339567",
+      "title": "Backend Developer - AI Trainer (Netherlands)",
+      "company": "Anyone Ai",
+      "url": "https://www.arbeitnow.nl/jobs/companies/anyone-ai/backend-developer-ai-trainer-netherlands-amsterdam-339567",
+      "location": "Netherlands",
       "remote": false,
       "tags": [
-        "Investment Org. - Finance",
-        "Full Time",
-        "junior",
-        "júnior",
-        "sql"
+        "Software Engineering",
+        "Part Time",
+        "java",
+        "junit",
+        "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-11-28T06:40:15.000Z"
+      "published_at": "2026-11-30T21:40:14.000Z"
     },
     {
       "id": "github-backend-br-vagas-12493",
@@ -109,46 +109,23 @@
       "published_at": "2026-11-07T20:58:13Z"
     },
     {
-      "id": "github-backend-br-vagas-12468",
-      "title": "Cloud Engineer, Application Modernization, Gemini Enterprise and AI Agents, Google Professional Services ( Spanish, English) na Google",
-      "company": "Google",
-      "url": "https://github.com/backend-br/vagas/issues/12468",
-      "location": "",
+      "id": "arbeitnow-junior-data-scientist-amsterdam-349877",
+      "title": "Junior Data Scientist",
+      "company": "Rewire",
+      "url": "https://www.arbeitnow.nl/jobs/companies/rewire/junior-data-scientist-amsterdam-349877",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
       "remote": false,
       "tags": [
-        "JavaScript",
-        "Python",
-        "Node.js",
-        "Java",
-        "Go",
-        "Git",
-        "Linux",
-        "Kubernetes",
-        "java"
+        "Data Science",
+        "Entry",
+        "fulltime fixed term",
+        "intern",
+        "internship",
+        "junior",
+        "júnior"
       ],
-      "source": "github",
-      "published_at": "2026-10-14T21:02:00Z"
-    },
-    {
-      "id": "github-backend-br-vagas-12461",
-      "title": "Data Engineer, YouTube Marketing na Google",
-      "company": "Google",
-      "url": "https://github.com/backend-br/vagas/issues/12461",
-      "location": "",
-      "remote": false,
-      "tags": [
-        "JavaScript",
-        "Python",
-        "Java",
-        "Go",
-        "MongoDB",
-        "C++",
-        "verificada",
-        "link-quebrado",
-        "java"
-      ],
-      "source": "github",
-      "published_at": "2026-10-14T20:46:23Z"
+      "source": "arbeitnow",
+      "published_at": "2026-11-30T15:31:26.000Z"
     },
     {
       "id": "github-backend-br-vagas-12460",
@@ -170,6 +147,25 @@
       "published_at": "2026-10-14T20:44:39Z"
     },
     {
+      "id": "arbeitnow-junior-data-engineer-amsterdam-175315",
+      "title": "Junior Data Engineer",
+      "company": "Rewire",
+      "url": "https://www.arbeitnow.nl/jobs/companies/rewire/junior-data-engineer-amsterdam-175315",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "remote": false,
+      "tags": [
+        "Data Engineering",
+        "Entry",
+        "fulltime fixed term",
+        "intern",
+        "internship",
+        "junior",
+        "júnior"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-11-30T15:31:26.000Z"
+    },
+    {
       "id": "github-backend-br-vagas-12453",
       "title": "Software Engineer, Early Career (For Women in Tech Candidates) na Google",
       "company": "Google",
@@ -187,6 +183,24 @@
       ],
       "source": "github",
       "published_at": "2026-10-14T20:34:32Z"
+    },
+    {
+      "id": "arbeitnow-backend-developer-integrations-team-delft-82806",
+      "title": "Backend Developer Integrations Team",
+      "company": "Momo Medical",
+      "url": "https://www.arbeitnow.nl/jobs/companies/momo-medical/backend-developer-integrations-team-delft-82806",
+      "location": "Delft, Zuid-Holland, Netherlands",
+      "remote": false,
+      "tags": [
+        "Development - Platform Plumbers",
+        "Experienced",
+        "fulltime fixed term",
+        "intern",
+        "java",
+        "backend"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-11-30T15:31:24.000Z"
     },
     {
       "id": "github-backend-br-vagas-12452",
@@ -210,23 +224,22 @@
       "published_at": "2026-10-14T20:30:15Z"
     },
     {
-      "id": "github-backend-br-vagas-12451",
-      "title": "Forward Deployed Engineer, Gen AI, Google Cloud (English, Portuguese) na Google",
-      "company": "Google",
-      "url": "https://github.com/backend-br/vagas/issues/12451",
-      "location": "Remoto",
+      "id": "arbeitnow-unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857",
+      "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
+      "company": "IndieKidz GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857",
+      "location": "Berlin",
       "remote": true,
       "tags": [
-        "Python",
-        "Remoto",
-        "GCP",
-        "verificada",
-        "link-quebrado",
-        "formato-sugerido",
-        "remoto"
+        "Remote",
+        "Data Scientist",
+        "Internship",
+        "internship",
+        "no experience required / student",
+        "intern"
       ],
-      "source": "github",
-      "published_at": "2026-10-14T20:28:54Z"
+      "source": "arbeitnow",
+      "published_at": "2026-11-30T14:30:52.000Z"
     },
     {
       "id": "github-backend-br-vagas-12444",
@@ -253,6 +266,22 @@
       "published_at": "2026-10-13T19:51:25Z"
     },
     {
+      "id": "arbeitnow-net-back-end-developer-medior-enschede-36794",
+      "title": ".NET Back-end Developer (medior)",
+      "company": "Innovadis B.V.",
+      "url": "https://www.arbeitnow.nl/jobs/companies/innovadis-bv/net-back-end-developer-medior-enschede-36794",
+      "location": "Enschede, Overijssel, Nederland",
+      "remote": false,
+      "tags": [
+        "Development",
+        "Experienced",
+        "fulltime",
+        "back-end"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-11-30T12:51:28.000Z"
+    },
+    {
       "id": "github-backend-br-vagas-12440",
       "title": "Full-stack Engineer React.js • UX Design • Node.js",
       "company": "Strider",
@@ -268,6 +297,22 @@
       ],
       "source": "github",
       "published_at": "2026-10-07T14:02:31Z"
+    },
+    {
+      "id": "arbeitnow-application-support-engineer-finance-it-sql-python-zurich-6376",
+      "title": "Application Support Engineer – Finance IT (SQL, Python)",
+      "company": "PROSTAFF Schweiz GmbH",
+      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/application-support-engineer-finance-it-sql-python-zurich-6376",
+      "location": "Zürich",
+      "remote": false,
+      "tags": [
+        "Applications Administration",
+        "Unbefristeter arbeitsvertrag",
+        "berufserfahren",
+        "sql"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-11-30T11:31:00.000Z"
     },
     {
       "id": "github-backend-br-vagas-12432",
