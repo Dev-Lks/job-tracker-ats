@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:23:50.044Z",
+  "updated_at": "2026-12-03T13:02:12.366Z",
   "count": 10,
   "filters": {
     "remoteOnly": false,
@@ -68,24 +68,26 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-junior-engineer-typescript-python-devops-ai-data-berlin-65405",
-      "title": "Junior Engineer (Typescript / Python / DevOps / AI / Data)",
-      "company": "Almedia",
-      "url": "https://www.arbeitnow.com/jobs/companies/almedia/junior-engineer-typescript-python-devops-ai-data-berlin-65405",
-      "location": "Berlin",
+      "id": "arbeitnow-softwareentwickler-java-bad-homburg-36341",
+      "title": "Softwareentwickler Java (m/w/d)",
+      "company": "ATIS systems GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/atis-systems-gmbh/softwareentwickler-java-bad-homburg-36341",
+      "location": "Bad Homburg",
       "remote": false,
       "tags": [
-        "Tech",
-        "Full Time",
+        "Software Development",
+        "Unbefristeter arbeitsvertrag",
+        "berufserfahren",
         "intern",
-        "internship",
-        "junior",
-        "júnior",
+        "java",
+        "jpa",
+        "hibernate",
+        "maven",
         "sql",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-02T06:40:10.000Z"
+      "published_at": "2026-12-03T11:31:27.000Z"
     },
     {
       "id": "github-backend-br-vagas-12493",
@@ -112,19 +114,24 @@
       "published_at": "2026-11-07T20:58:13Z"
     },
     {
-      "id": "arbeitnow-software-engineer-python-backend-schiphol-rijk-315200",
-      "title": "Software Engineer - Python Backend",
-      "company": "Schubergphilis",
-      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/software-engineer-python-backend-schiphol-rijk-315200",
-      "location": "Schiphol-Rijk",
+      "id": "arbeitnow-aiot-backend-developer-munich-374786",
+      "title": "AIoT Backend Developer",
+      "company": "Concept Reply GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/concept-reply-gmbh/aiot-backend-developer-munich-374786",
+      "location": "Munich",
       "remote": false,
       "tags": [
-        "Technology",
+        "Software Development",
+        "Unbefristeter arbeitsvertrag",
+        "berufserfahren",
         "intern",
+        "java",
+        "spring",
+        "sql",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-02T03:55:20.000Z"
+      "published_at": "2026-12-03T09:00:54.000Z"
     },
     {
       "id": "github-backend-br-vagas-12460",
