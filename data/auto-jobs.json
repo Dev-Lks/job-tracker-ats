@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T13:02:12.366Z",
-  "count": 10,
+  "updated_at": "2026-12-04T19:32:11.662Z",
+  "count": 13,
   "filters": {
     "remoteOnly": false,
     "keywords": [
@@ -68,26 +68,21 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-softwareentwickler-java-bad-homburg-36341",
-      "title": "Softwareentwickler Java (m/w/d)",
-      "company": "ATIS systems GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/atis-systems-gmbh/softwareentwickler-java-bad-homburg-36341",
-      "location": "Bad Homburg",
+      "id": "arbeitnow-product-engineer-backend-billing-cologne-244480",
+      "title": "Product Engineer Backend (Go) - Billing (d/f/m)",
+      "company": "SpotmyEnergy GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/spotmyenergy-gmbh/product-engineer-backend-billing-cologne-244480",
+      "location": "Cologne",
       "remote": false,
       "tags": [
         "Software Development",
-        "Unbefristeter arbeitsvertrag",
-        "berufserfahren",
-        "intern",
-        "java",
-        "jpa",
-        "hibernate",
-        "maven",
+        "Permanent employment (unbefristeter arbeitsvertrag)",
+        "professional / experienced",
         "sql",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-03T11:31:27.000Z"
+      "published_at": "2026-12-04T16:47:41.000Z"
     },
     {
       "id": "github-backend-br-vagas-12493",
@@ -114,24 +109,28 @@
       "published_at": "2026-11-07T20:58:13Z"
     },
     {
-      "id": "arbeitnow-aiot-backend-developer-munich-374786",
-      "title": "AIoT Backend Developer",
-      "company": "Concept Reply GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/concept-reply-gmbh/aiot-backend-developer-munich-374786",
-      "location": "Munich",
+      "id": "arbeitnow-professional-backend-developer-wurzburg-51375",
+      "title": "Professional Backend Developer (w/m/d)",
+      "company": "Plunet GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/plunet-gmbh/professional-backend-developer-wurzburg-51375",
+      "location": "Würzburg",
       "remote": false,
       "tags": [
         "Software Development",
         "Unbefristeter arbeitsvertrag",
-        "berufserfahren",
         "intern",
+        "junior",
+        "júnior",
         "java",
         "spring",
-        "sql",
-        "backend"
+        "spring boot",
+        "springboot",
+        "hibernate",
+        "junit",
+        "docker"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-03T09:00:54.000Z"
+      "published_at": "2026-12-04T14:01:11.000Z"
     },
     {
       "id": "github-backend-br-vagas-12460",
@@ -153,6 +152,24 @@
       "published_at": "2026-10-14T20:44:39Z"
     },
     {
+      "id": "arbeitnow-backend-engineer-all-genders-berlin-191371",
+      "title": "Backend Engineer (all genders)",
+      "company": "JustPlay GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/backend-engineer-all-genders-berlin-191371",
+      "location": "Berlin (Hybrid)",
+      "remote": false,
+      "tags": [
+        "Engineering",
+        "Full Time",
+        "intern",
+        "java",
+        "postgresql",
+        "backend"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-04T12:40:13.000Z"
+    },
+    {
       "id": "github-backend-br-vagas-12453",
       "title": "Software Engineer, Early Career (For Women in Tech Candidates) na Google",
       "company": "Google",
@@ -170,6 +187,24 @@
       ],
       "source": "github",
       "published_at": "2026-10-14T20:34:32Z"
+    },
+    {
+      "id": "arbeitnow-junior-pricing-data-scientist-london-345823",
+      "title": "Junior Pricing Data Scientist",
+      "company": "Marshmallow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/marshmallow/junior-pricing-data-scientist-london-345823",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Pricing",
+        "Full Time",
+        "intern",
+        "internship",
+        "junior",
+        "júnior"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-04T12:40:13.000Z"
     },
     {
       "id": "github-backend-br-vagas-12452",
@@ -191,6 +226,25 @@
       ],
       "source": "github",
       "published_at": "2026-10-14T20:30:15Z"
+    },
+    {
+      "id": "arbeitnow-junior-data-engineer-utrecht-217872",
+      "title": "Junior Data Engineer",
+      "company": "IG&H",
+      "url": "https://www.arbeitnow.nl/jobs/companies/igh/junior-data-engineer-utrecht-217872",
+      "location": "Utrecht, Utrecht, Nederland",
+      "remote": false,
+      "tags": [
+        "Data & AI",
+        "Entry",
+        "fulltime fixed term",
+        "intern",
+        "junior",
+        "júnior",
+        "sql"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-04T06:31:12.000Z"
     },
     {
       "id": "github-backend-br-vagas-12444",
