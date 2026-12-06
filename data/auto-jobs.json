@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T19:01:13.168Z",
-  "count": 9,
+  "updated_at": "2026-12-06T18:59:04.891Z",
+  "count": 8,
   "filters": {
     "remoteOnly": false,
     "keywords": [
@@ -67,24 +67,6 @@
     ]
   },
   "jobs": [
-    {
-      "id": "arbeitnow-it-internship-backend-engineer-rotterdam-367215",
-      "title": "IT Internship: Backend Engineer",
-      "company": "Swisscom",
-      "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-backend-engineer-rotterdam-367215",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "remote": false,
-      "tags": [
-        "IT & DevOps",
-        "Student college",
-        "internship",
-        "intern",
-        "sql",
-        "backend"
-      ],
-      "source": "arbeitnow",
-      "published_at": "2026-12-04T21:31:21.000Z"
-    },
     {
       "id": "github-backend-br-vagas-12493",
       "title": "Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI",
