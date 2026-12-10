@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T22:10:00.918Z",
-  "count": 10,
+  "updated_at": "2026-12-10T01:13:50.084Z",
+  "count": 14,
   "filters": {
     "remoteOnly": false,
     "keywords": [
@@ -68,20 +68,87 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-developpeur-confirme-oracle-pl-sql-h-f-vannes-230995",
-      "title": "Développeur Confirmé Oracle PL/SQL H/F",
-      "company": "S-quaar",
-      "url": "https://www.arbeitnow.fr/jobs/companies/s-quaar/developpeur-confirme-oracle-pl-sql-h-f-vannes-230995",
-      "location": "Vannes",
+      "id": "github-backend-br-vagas-12508",
+      "title": "Estágio em Engenharia de IA · Python na hsnlabs",
+      "company": "",
+      "url": "https://github.com/backend-br/vagas/issues/12508",
+      "location": "Estagiário · Remoto",
+      "remote": true,
+      "tags": [
+        "Estagiário",
+        "Python",
+        "Remoto",
+        "Testes automatizados",
+        "SQL",
+        "Git",
+        "Docker",
+        "Contrato",
+        "estágio",
+        "estagio",
+        "sql",
+        "docker"
+      ],
+      "source": "github",
+      "published_at": "2026-12-09T18:59:28Z"
+    },
+    {
+      "id": "arbeitnow-functioneel-applicatie-beheerder-backend-platform-assen-230641",
+      "title": "Functioneel Applicatie Beheerder Backend Platform",
+      "company": "Univé",
+      "url": "https://www.arbeitnow.nl/jobs/companies/unive/functioneel-applicatie-beheerder-backend-platform-assen-230641",
+      "location": "Assen, Drenthe, Nederland",
       "remote": false,
       "tags": [
-        "Software Development",
-        "Cdi - contrat à durée indéterminée",
-        "professionnel / expérimenté",
-        "sql"
+        "IT & Data",
+        "Student college",
+        "freelance",
+        "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-08T17:00:52.000Z"
+      "published_at": "2026-12-09T15:31:30.000Z"
+    },
+    {
+      "id": "github-backend-br-vagas-12507",
+      "title": "AI Engineer Jr. · Python & AI Agents na hsnlabs",
+      "company": "",
+      "url": "https://github.com/backend-br/vagas/issues/12507",
+      "location": "",
+      "remote": true,
+      "tags": [
+        "PJ",
+        "Júnior",
+        "Python",
+        "Testes automatizados",
+        "PostgreSQL",
+        "SQL",
+        "Git",
+        "Docker",
+        "junior",
+        "júnior",
+        "jr",
+        "postgresql"
+      ],
+      "source": "github",
+      "published_at": "2026-12-09T18:59:26Z"
+    },
+    {
+      "id": "arbeitnow-devops-engineer-java-kafka-bern-434312",
+      "title": "DevOps Engineer Java/Kafka",
+      "company": "Coopers Group AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/devops-engineer-java-kafka-bern-434312",
+      "location": "Bern",
+      "remote": false,
+      "tags": [
+        "System and Network Administration",
+        "Befristeter arbeitsvertrag",
+        "berufserfahren",
+        "java",
+        "spring",
+        "spring boot",
+        "backend"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-09T11:01:53.000Z"
     },
     {
       "id": "github-backend-br-vagas-12493",
@@ -108,23 +175,20 @@
       "published_at": "2026-11-07T20:58:13Z"
     },
     {
-      "id": "arbeitnow-java-amp-python-amp-edgecomputing-embedded-engineer-im-bahnumfeld-76084-winterthur-3373",
-      "title": "Java & Python & Edgecomputing/embedded Engineer im Bahnumfeld (76084)",
-      "company": "IQ Plus AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/java-amp-python-amp-edgecomputing-embedded-engineer-im-bahnumfeld-76084-winterthur-3373",
-      "location": "Winterthur",
-      "remote": true,
+      "id": "arbeitnow-digital-master-data-intern-amsterdam-hq-north-holland-246497",
+      "title": "Digital Master Data Intern",
+      "company": "Karl Lagerfeld",
+      "url": "https://www.arbeitnow.nl/jobs/companies/karl-lagerfeld/digital-master-data-intern-amsterdam-hq-north-holland-246497",
+      "location": "Amsterdam (HQ), North Holland",
+      "remote": false,
       "tags": [
-        "Remote",
-        "Software Development",
-        "Unbefristeter arbeitsvertrag",
-        "berufserfahren",
-        "java",
-        "spring",
-        "spring boot"
+        "Digital Commerce",
+        "Internship",
+        "intern",
+        "internship"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-07T17:47:40.000Z"
+      "published_at": "2026-12-09T03:07:00.000Z"
     },
     {
       "id": "github-backend-br-vagas-12460",
@@ -144,6 +208,24 @@
       ],
       "source": "github",
       "published_at": "2026-10-14T20:44:39Z"
+    },
+    {
+      "id": "arbeitnow-junior-data-engineer-eindhoven-481076",
+      "title": "Junior Data Engineer",
+      "company": "Itility B.V.",
+      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/junior-data-engineer-eindhoven-481076",
+      "location": "Eindhoven, Noord-Brabant, Netherlands",
+      "remote": false,
+      "tags": [
+        "Data & AI",
+        "Entry",
+        "fulltime fixed term",
+        "intern",
+        "junior",
+        "júnior"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-09T00:51:32.000Z"
     },
     {
       "id": "github-backend-br-vagas-12453",
