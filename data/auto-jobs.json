@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:13:50.084Z",
+  "updated_at": "2026-12-11T04:01:40.268Z",
   "count": 14,
   "filters": {
     "remoteOnly": false,
@@ -68,6 +68,23 @@
   },
   "jobs": [
     {
+      "id": "arbeitnow-it-internship-ai-engineer-ip-networks-routing-rotterdam-293992",
+      "title": "IT Internship - AI Engineer (IP-Networks Routing)",
+      "company": "Swisscom",
+      "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-ai-engineer-ip-networks-routing-rotterdam-293992",
+      "location": "Rotterdam, Zuid-Holland, Netherlands",
+      "remote": false,
+      "tags": [
+        "IT & DevOps",
+        "Student college",
+        "internship",
+        "intern",
+        "backend"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-11T00:51:35.000Z"
+    },
+    {
       "id": "github-backend-br-vagas-12508",
       "title": "Estágio em Engenharia de IA · Python na hsnlabs",
       "company": "",
@@ -92,20 +109,19 @@
       "published_at": "2026-12-09T18:59:28Z"
     },
     {
-      "id": "arbeitnow-functioneel-applicatie-beheerder-backend-platform-assen-230641",
-      "title": "Functioneel Applicatie Beheerder Backend Platform",
-      "company": "Univé",
-      "url": "https://www.arbeitnow.nl/jobs/companies/unive/functioneel-applicatie-beheerder-backend-platform-assen-230641",
-      "location": "Assen, Drenthe, Nederland",
+      "id": "arbeitnow-associate-data-engineering-uk-entry-level-london-374041",
+      "title": "Associate, Data Engineering, UK (Entry Level)",
+      "company": "wppmedia",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-data-engineering-uk-entry-level-london-374041",
+      "location": "London",
       "remote": false,
       "tags": [
-        "IT & Data",
-        "Student college",
-        "freelance",
-        "backend"
+        "Technology & Data",
+        "entry level",
+        "sql"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-09T15:31:30.000Z"
+      "published_at": "2026-12-10T21:55:25.000Z"
     },
     {
       "id": "github-backend-br-vagas-12507",
@@ -132,23 +148,19 @@
       "published_at": "2026-12-09T18:59:26Z"
     },
     {
-      "id": "arbeitnow-devops-engineer-java-kafka-bern-434312",
-      "title": "DevOps Engineer Java/Kafka",
-      "company": "Coopers Group AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/devops-engineer-java-kafka-bern-434312",
-      "location": "Bern",
+      "id": "arbeitnow-software-engineer-backend-london-445526",
+      "title": "Software Engineer, Backend",
+      "company": "Adaptyv",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/adaptyv/software-engineer-backend-london-445526",
+      "location": "London",
       "remote": false,
       "tags": [
-        "System and Network Administration",
-        "Befristeter arbeitsvertrag",
-        "berufserfahren",
-        "java",
-        "spring",
-        "spring boot",
+        "Software",
+        "Full Time",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-09T11:01:53.000Z"
+      "published_at": "2026-12-10T21:40:10.000Z"
     },
     {
       "id": "github-backend-br-vagas-12493",
@@ -175,20 +187,19 @@
       "published_at": "2026-11-07T20:58:13Z"
     },
     {
-      "id": "arbeitnow-digital-master-data-intern-amsterdam-hq-north-holland-246497",
-      "title": "Digital Master Data Intern",
-      "company": "Karl Lagerfeld",
-      "url": "https://www.arbeitnow.nl/jobs/companies/karl-lagerfeld/digital-master-data-intern-amsterdam-hq-north-holland-246497",
-      "location": "Amsterdam (HQ), North Holland",
+      "id": "arbeitnow-software-engineer-backend-lausanne-132590",
+      "title": "Software Engineer, Backend",
+      "company": "Adaptyv",
+      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/software-engineer-backend-lausanne-132590",
+      "location": "Lausanne",
       "remote": false,
       "tags": [
-        "Digital Commerce",
-        "Internship",
-        "intern",
-        "internship"
+        "Software",
+        "Full Time",
+        "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-09T03:07:00.000Z"
+      "published_at": "2026-12-10T21:40:10.000Z"
     },
     {
       "id": "github-backend-br-vagas-12460",
@@ -208,24 +219,6 @@
       ],
       "source": "github",
       "published_at": "2026-10-14T20:44:39Z"
-    },
-    {
-      "id": "arbeitnow-junior-data-engineer-eindhoven-481076",
-      "title": "Junior Data Engineer",
-      "company": "Itility B.V.",
-      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/junior-data-engineer-eindhoven-481076",
-      "location": "Eindhoven, Noord-Brabant, Netherlands",
-      "remote": false,
-      "tags": [
-        "Data & AI",
-        "Entry",
-        "fulltime fixed term",
-        "intern",
-        "junior",
-        "júnior"
-      ],
-      "source": "arbeitnow",
-      "published_at": "2026-12-09T00:51:32.000Z"
     },
     {
       "id": "github-backend-br-vagas-12453",
