@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T03:54:36.630Z",
-  "count": 14,
+  "updated_at": "2026-12-13T02:30:16.629Z",
+  "count": 11,
   "filters": {
     "remoteOnly": false,
     "keywords": [
@@ -68,25 +68,25 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-java-neo4j-entwickler-hr-saas-full-remote-in-de-germany-49337",
-      "title": "Java / Neo4j Entwickler (m/w/d) | HR SaaS | Full Remote in DE",
-      "company": "Kooku",
-      "url": "https://www.arbeitnow.com/jobs/companies/kooku/java-neo4j-entwickler-hr-saas-full-remote-in-de-germany-49337",
-      "location": "Germany",
-      "remote": true,
+      "id": "arbeitnow-software-engineer-java-338169",
+      "title": "Software Engineer - Java",
+      "company": "Xdesign",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/software-engineer-java-338169",
+      "location": "",
+      "remote": false,
       "tags": [
-        "Gesellschaft für innovative Personalwirtschaftssysteme mbH",
-        "Remote",
-        "Full time",
-        "mid-senior",
-        "intern",
+        "Backend",
         "java",
-        "docker",
-        "backend",
-        "home office"
+        "spring",
+        "spring boot",
+        "jpa",
+        "hibernate",
+        "postgresql",
+        "sql",
+        "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-12T00:20:11.000Z"
+      "published_at": "2026-12-13T00:55:18.000Z"
     },
     {
       "id": "github-backend-br-vagas-12508",
@@ -113,23 +113,21 @@
       "published_at": "2026-12-09T18:59:28Z"
     },
     {
-      "id": "arbeitnow-backend-developer-eindhoven-257496",
-      "title": "Backend Developer",
-      "company": "GradeMatch",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/backend-developer-eindhoven-257496",
-      "location": "Eindhoven, Noord-Brabant, Nederland",
+      "id": "arbeitnow-backend-engineer-integration-platform-zurich-389871",
+      "title": "Backend Engineer - Integration Platform",
+      "company": "BLP Digital AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/backend-engineer-integration-platform-zurich-389871",
+      "location": "Zurich",
       "remote": false,
       "tags": [
-        "Software Engineering",
-        "Mid",
-        "fulltime fixed term",
-        "java",
-        "sql",
+        "Engineering",
+        "Full Time",
+        "intern",
         "docker",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-11T21:51:42.000Z"
+      "published_at": "2026-12-11T15:40:13.000Z"
     },
     {
       "id": "github-backend-br-vagas-12507",
@@ -156,28 +154,6 @@
       "published_at": "2026-12-09T18:59:26Z"
     },
     {
-      "id": "arbeitnow-developpeur-full-stack-java-react-circularity-repair-paris-paris-57506",
-      "title": "Développeur Full Stack (Java/React) - Circularity _ Repair",
-      "company": "Decathlontechnology",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/developpeur-full-stack-java-react-circularity-repair-paris-paris-57506",
-      "location": "Paris, Paris",
-      "remote": false,
-      "tags": [
-        "Engineering",
-        "intern",
-        "java",
-        "spring",
-        "spring boot",
-        "springboot",
-        "postgresql",
-        "docker",
-        "backend",
-        "back-end"
-      ],
-      "source": "arbeitnow",
-      "published_at": "2026-12-11T18:55:29.000Z"
-    },
-    {
       "id": "github-backend-br-vagas-12493",
       "title": "Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI",
       "company": "MKdigital",
@@ -202,23 +178,6 @@
       "published_at": "2026-11-07T20:58:13Z"
     },
     {
-      "id": "arbeitnow-backend-engineer-integration-platform-zurich-389871",
-      "title": "Backend Engineer - Integration Platform",
-      "company": "BLP Digital AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/backend-engineer-integration-platform-zurich-389871",
-      "location": "Zurich",
-      "remote": false,
-      "tags": [
-        "Engineering",
-        "Full Time",
-        "intern",
-        "docker",
-        "backend"
-      ],
-      "source": "arbeitnow",
-      "published_at": "2026-12-11T15:40:13.000Z"
-    },
-    {
       "id": "github-backend-br-vagas-12460",
       "title": "Early Career Software Engineer, People with Disabilities na Google",
       "company": "Google",
@@ -236,21 +195,6 @@
       ],
       "source": "github",
       "published_at": "2026-10-14T20:44:39Z"
-    },
-    {
-      "id": "arbeitnow-software-engineer-backend-lausanne-132590",
-      "title": "Software Engineer, Backend",
-      "company": "Adaptyv",
-      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/software-engineer-backend-lausanne-132590",
-      "location": "Lausanne",
-      "remote": false,
-      "tags": [
-        "Software",
-        "Full Time",
-        "backend"
-      ],
-      "source": "arbeitnow",
-      "published_at": "2026-12-10T21:40:10.000Z"
     },
     {
       "id": "github-backend-br-vagas-12453",
