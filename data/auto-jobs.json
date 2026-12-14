@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T02:30:16.629Z",
+  "updated_at": "2026-12-14T02:17:19.808Z",
   "count": 11,
   "filters": {
     "remoteOnly": false,
@@ -68,25 +68,20 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-software-engineer-java-338169",
-      "title": "Software Engineer - Java",
-      "company": "Xdesign",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/software-engineer-java-338169",
-      "location": "",
+      "id": "arbeitnow-java-software-engineer-amsterdam-446262",
+      "title": "Java Software Engineer",
+      "company": "Imc",
+      "url": "https://www.arbeitnow.nl/jobs/companies/imc/java-software-engineer-amsterdam-446262",
+      "location": "Amsterdam",
       "remote": false,
       "tags": [
-        "Backend",
+        "Technology",
+        "intern",
         "java",
-        "spring",
-        "spring boot",
-        "jpa",
-        "hibernate",
-        "postgresql",
-        "sql",
-        "backend"
+        "docker"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-13T00:55:18.000Z"
+      "published_at": "2026-12-13T18:55:30.000Z"
     },
     {
       "id": "github-backend-br-vagas-12508",
@@ -113,21 +108,18 @@
       "published_at": "2026-12-09T18:59:28Z"
     },
     {
-      "id": "arbeitnow-backend-engineer-integration-platform-zurich-389871",
-      "title": "Backend Engineer - Integration Platform",
-      "company": "BLP Digital AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/backend-engineer-integration-platform-zurich-389871",
-      "location": "Zurich",
+      "id": "arbeitnow-software-engineer-backend-75553",
+      "title": "Software Engineer, Backend",
+      "company": "Sevenroomsuk",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sevenroomsuk/software-engineer-backend-75553",
+      "location": "",
       "remote": false,
       "tags": [
-        "Engineering",
-        "Full Time",
-        "intern",
-        "docker",
+        "351 In-Store R&D",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-11T15:40:13.000Z"
+      "published_at": "2026-12-13T03:55:23.000Z"
     },
     {
       "id": "github-backend-br-vagas-12507",
