@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:17:19.808Z",
+  "updated_at": "2026-12-15T08:10:06.286Z",
   "count": 11,
   "filters": {
     "remoteOnly": false,
@@ -68,20 +68,20 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-java-software-engineer-amsterdam-446262",
-      "title": "Java Software Engineer",
-      "company": "Imc",
-      "url": "https://www.arbeitnow.nl/jobs/companies/imc/java-software-engineer-amsterdam-446262",
-      "location": "Amsterdam",
+      "id": "arbeitnow-macro-data-analyst-internship-london-191002",
+      "title": "Macro Data Analyst Internship",
+      "company": "Point72",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/point72/macro-data-analyst-internship-london-191002",
+      "location": "London",
       "remote": false,
       "tags": [
-        "Technology",
+        "Market Intelligence",
         "intern",
-        "java",
-        "docker"
+        "internship",
+        "spring"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-13T18:55:30.000Z"
+      "published_at": "2026-12-15T06:55:13.000Z"
     },
     {
       "id": "github-backend-br-vagas-12508",
@@ -108,18 +108,20 @@
       "published_at": "2026-12-09T18:59:28Z"
     },
     {
-      "id": "arbeitnow-software-engineer-backend-75553",
-      "title": "Software Engineer, Backend",
-      "company": "Sevenroomsuk",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sevenroomsuk/software-engineer-backend-75553",
-      "location": "",
+      "id": "arbeitnow-backend-engineer-marketing-automation-mfx-berlin-berlin-134349",
+      "title": "Backend Engineer - Marketing Automation (m,f,x)",
+      "company": "hellofresh",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/backend-engineer-marketing-automation-mfx-berlin-berlin-134349",
+      "location": "Berlin, Berlin",
       "remote": false,
       "tags": [
-        "351 In-Store R&D",
+        "Marketing",
+        "intern",
+        "sql",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-13T03:55:23.000Z"
+      "published_at": "2026-12-14T21:55:31.000Z"
     },
     {
       "id": "github-backend-br-vagas-12507",
@@ -146,28 +148,20 @@
       "published_at": "2026-12-09T18:59:26Z"
     },
     {
-      "id": "github-backend-br-vagas-12493",
-      "title": "Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI",
-      "company": "MKdigital",
-      "url": "https://github.com/backend-br/vagas/issues/12493",
-      "location": "Remoto",
-      "remote": true,
+      "id": "arbeitnow-java-software-engineer-amsterdam-446262",
+      "title": "Java Software Engineer",
+      "company": "Imc",
+      "url": "https://www.arbeitnow.nl/jobs/companies/imc/java-software-engineer-amsterdam-446262",
+      "location": "Amsterdam",
+      "remote": false,
       "tags": [
-        "PJ",
-        "Júnior",
-        "JavaScript",
-        "Python",
-        "Remoto",
-        "Testes automatizados",
-        "TypeScript",
-        "PostgreSQL",
-        "junior",
-        "júnior",
+        "Technology",
+        "intern",
         "java",
-        "postgresql"
+        "docker"
       ],
-      "source": "github",
-      "published_at": "2026-11-07T20:58:13Z"
+      "source": "arbeitnow",
+      "published_at": "2026-12-13T18:55:30.000Z"
     },
     {
       "id": "github-backend-br-vagas-12460",
