@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T20:06:53.016Z",
-  "count": 8,
+  "updated_at": "2026-12-17T17:00:43.548Z",
+  "count": 10,
   "filters": {
     "remoteOnly": false,
     "keywords": [
@@ -68,6 +68,24 @@
   },
   "jobs": [
     {
+      "id": "arbeitnow-intern-in-data-and-ai-products-80-100-zurich-223585",
+      "title": "Intern in Data and AI Products (80-100%)",
+      "company": "Climeworks",
+      "url": "https://www.arbeitnow.ch/jobs/companies/climeworks/intern-in-data-and-ai-products-80-100-zurich-223585",
+      "location": "Zurich, Zürich, Switzerland",
+      "remote": false,
+      "tags": [
+        "Operations",
+        "Student college",
+        "fulltime fixed term",
+        "intern",
+        "internship",
+        "sql"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-17T15:31:51.000Z"
+    },
+    {
       "id": "github-backend-br-vagas-12508",
       "title": "Estágio em Engenharia de IA · Python na hsnlabs",
       "company": "",
@@ -90,6 +108,24 @@
       ],
       "source": "github",
       "published_at": "2026-12-09T18:59:28Z"
+    },
+    {
+      "id": "arbeitnow-software-engineer-backend-devops-full-time-dubendorf-20955",
+      "title": "Software Engineer - Backend/DevOps (Full-time)",
+      "company": "Dufour Aerospace",
+      "url": "https://www.arbeitnow.ch/jobs/companies/dufour-aerospace/software-engineer-backend-devops-full-time-dubendorf-20955",
+      "location": "Dübendorf",
+      "remote": false,
+      "tags": [
+        "Software Development",
+        "Indefinite contract (unbefristeter arbeitsvertrag)",
+        "professional / experienced",
+        "postgresql",
+        "docker",
+        "backend"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-17T14:31:33.000Z"
     },
     {
       "id": "github-backend-br-vagas-12507",
