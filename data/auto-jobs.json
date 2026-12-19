@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T16:34:11.055Z",
-  "count": 11,
+  "updated_at": "2026-12-19T15:39:28.691Z",
+  "count": 10,
   "filters": {
     "remoteOnly": false,
     "keywords": [
@@ -68,26 +68,24 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-junior-data-engineer-consultant-cologne-351592",
-      "title": "(Junior) Data Engineer & Consultant (m/w/d)",
-      "company": "neonto",
-      "url": "https://www.arbeitnow.com/jobs/companies/neonto/junior-data-engineer-consultant-cologne-351592",
-      "location": "Cologne",
+      "id": "arbeitnow-trade-marketing-data-intern-f-h-issy-les-moulineaux-170200",
+      "title": "Trade Marketing & Data Intern (F/H)",
+      "company": "Withings",
+      "url": "https://www.arbeitnow.fr/jobs/companies/withings/trade-marketing-data-intern-f-h-issy-les-moulineaux-170200",
+      "location": "Issy-les-Moulineaux, France",
       "remote": false,
       "tags": [
-        "Data Processing",
-        "Data Engineer",
-        "Unbefristeter arbeitsvertrag",
-        "berufseinstieg",
+        "Consumer Electronics",
+        "Sales",
+        "Planning & Opérations",
+        "Full time",
         "intern",
-        "junior",
-        "júnior",
-        "java",
-        "sql",
-        "docker"
+        "internship",
+        "spring",
+        "sql"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-18T14:31:11.000Z"
+      "published_at": "2026-12-19T05:20:05.000Z"
     },
     {
       "id": "github-backend-br-vagas-12508",
@@ -114,23 +112,22 @@
       "published_at": "2026-12-09T18:59:28Z"
     },
     {
-      "id": "arbeitnow-analista-programador-a-full-stack-java-angular-switzerland-285088",
-      "title": "Analista Programador/a Full Stack Java & Angular",
-      "company": "Jobgether",
-      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/analista-programador-a-full-stack-java-angular-switzerland-285088",
-      "location": "Switzerland",
-      "remote": false,
+      "id": "arbeitnow-remote-qa-automation-engineer-backend-330912",
+      "title": "QA Automation Engineer (Backend)",
+      "company": "Ideasoft",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+      "location": "Remote",
+      "remote": true,
       "tags": [
-        "IT",
-        "Full-time",
+        "Dedicated Engineering Teams",
+        "Full Time",
         "intern",
         "java",
-        "spring",
-        "spring boot",
+        "docker",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-18T03:07:39.000Z"
+      "published_at": "2026-12-19T00:40:13.000Z"
     },
     {
       "id": "github-backend-br-vagas-12507",
@@ -155,23 +152,6 @@
       ],
       "source": "github",
       "published_at": "2026-12-09T18:59:26Z"
-    },
-    {
-      "id": "arbeitnow-junior-data-center-shift-engineer-ams1-470620",
-      "title": "Junior Data Center Shift Engineer",
-      "company": "Serverfarm",
-      "url": "https://www.arbeitnow.nl/jobs/companies/serverfarm/junior-data-center-shift-engineer-ams1-470620",
-      "location": "AMS1",
-      "remote": false,
-      "tags": [
-        "Operations",
-        "Full-Time",
-        "intern",
-        "junior",
-        "júnior"
-      ],
-      "source": "arbeitnow",
-      "published_at": "2026-12-18T03:07:37.000Z"
     },
     {
       "id": "github-backend-br-vagas-12460",
