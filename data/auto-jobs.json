@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T15:39:28.691Z",
-  "count": 10,
+  "updated_at": "2026-12-20T15:54:56.735Z",
+  "count": 12,
   "filters": {
     "remoteOnly": false,
     "keywords": [
@@ -68,24 +68,19 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-trade-marketing-data-intern-f-h-issy-les-moulineaux-170200",
-      "title": "Trade Marketing & Data Intern (F/H)",
-      "company": "Withings",
-      "url": "https://www.arbeitnow.fr/jobs/companies/withings/trade-marketing-data-intern-f-h-issy-les-moulineaux-170200",
-      "location": "Issy-les-Moulineaux, France",
+      "id": "arbeitnow-associate-data-engineering-uk-entry-level-london-219692",
+      "title": "Associate, Data Engineering, UK (Entry Level)",
+      "company": "wppmedia",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-data-engineering-uk-entry-level-london-219692",
+      "location": "London",
       "remote": false,
       "tags": [
-        "Consumer Electronics",
-        "Sales",
-        "Planning & Opérations",
-        "Full time",
-        "intern",
-        "internship",
-        "spring",
+        "Technology & Data",
+        "entry level",
         "sql"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-19T05:20:05.000Z"
+      "published_at": "2026-12-20T09:55:19.000Z"
     },
     {
       "id": "github-backend-br-vagas-12508",
@@ -112,22 +107,22 @@
       "published_at": "2026-12-09T18:59:28Z"
     },
     {
-      "id": "arbeitnow-remote-qa-automation-engineer-backend-330912",
-      "title": "QA Automation Engineer (Backend)",
-      "company": "Ideasoft",
-      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
-      "location": "Remote",
-      "remote": true,
+      "id": "arbeitnow-python-backend-engineer-amsterdam-166235",
+      "title": "Python Backend Engineer",
+      "company": "Teampicnic",
+      "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/python-backend-engineer-amsterdam-166235",
+      "location": "Amsterdam",
+      "remote": false,
       "tags": [
-        "Dedicated Engineering Teams",
-        "Full Time",
+        "Engineering",
         "intern",
-        "java",
+        "postgresql",
+        "sql",
         "docker",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-19T00:40:13.000Z"
+      "published_at": "2026-12-20T03:55:36.000Z"
     },
     {
       "id": "github-backend-br-vagas-12507",
@@ -154,6 +149,21 @@
       "published_at": "2026-12-09T18:59:26Z"
     },
     {
+      "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+      "company": "ElevenLabs",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+      "location": "Remote",
+      "remote": true,
+      "tags": [
+        "Engineering & Product",
+        "Full Time",
+        "backend"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-20T00:40:18.000Z"
+    },
+    {
       "id": "github-backend-br-vagas-12460",
       "title": "Early Career Software Engineer, People with Disabilities na Google",
       "company": "Google",
@@ -171,6 +181,22 @@
       ],
       "source": "github",
       "published_at": "2026-10-14T20:44:39Z"
+    },
+    {
+      "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "company": "ElevenLabs",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+      "location": "Remote",
+      "remote": true,
+      "tags": [
+        "Engineering & Product",
+        "Full Time",
+        "intern",
+        "backend"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-20T00:40:18.000Z"
     },
     {
       "id": "github-backend-br-vagas-12453",
