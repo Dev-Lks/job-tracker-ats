@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T15:54:56.735Z",
-  "count": 12,
+  "updated_at": "2026-12-21T20:00:17.859Z",
+  "count": 17,
   "filters": {
     "remoteOnly": false,
     "keywords": [
@@ -68,19 +68,24 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-associate-data-engineering-uk-entry-level-london-219692",
-      "title": "Associate, Data Engineering, UK (Entry Level)",
-      "company": "wppmedia",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-data-engineering-uk-entry-level-london-219692",
-      "location": "London",
+      "id": "arbeitnow-junior-business-data-analyst-alkmaar-83932",
+      "title": "Junior Business Data Analyst",
+      "company": "Cefetra Group BV",
+      "url": "https://www.arbeitnow.nl/jobs/companies/cefetra-group-bv/junior-business-data-analyst-alkmaar-83932",
+      "location": "Alkmaar, Noord-Holland, Netherlands",
       "remote": false,
       "tags": [
-        "Technology & Data",
-        "entry level",
+        "Royal Ingredients Group B.V.",
+        "Entry",
+        "parttime fixed term",
+        "intern",
+        "internship",
+        "junior",
+        "júnior",
         "sql"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-20T09:55:19.000Z"
+      "published_at": "2026-12-21T18:31:54.000Z"
     },
     {
       "id": "github-backend-br-vagas-12508",
@@ -107,22 +112,21 @@
       "published_at": "2026-12-09T18:59:28Z"
     },
     {
-      "id": "arbeitnow-python-backend-engineer-amsterdam-166235",
-      "title": "Python Backend Engineer",
-      "company": "Teampicnic",
-      "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/python-backend-engineer-amsterdam-166235",
-      "location": "Amsterdam",
+      "id": "arbeitnow-backend-engineer-genai-platform-amsterdam-15179",
+      "title": "Backend Engineer, GenAI Platform",
+      "company": "DPG Media",
+      "url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/backend-engineer-genai-platform-amsterdam-15179",
+      "location": "Amsterdam, Noord-Holland, Nederland",
       "remote": false,
       "tags": [
-        "Engineering",
-        "intern",
-        "postgresql",
-        "sql",
-        "docker",
+        "Tech - Publishing Product & DPG Network - DPG Network",
+        "AI & Monetiz",
+        "Mid",
+        "fulltime permanent",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-20T03:55:36.000Z"
+      "published_at": "2026-12-21T18:31:54.000Z"
     },
     {
       "id": "github-backend-br-vagas-12507",
@@ -149,19 +153,25 @@
       "published_at": "2026-12-09T18:59:26Z"
     },
     {
-      "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
-      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-      "company": "ElevenLabs",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
-      "location": "Remote",
-      "remote": true,
+      "id": "arbeitnow-junior-data-engineer-schwerpunkt-data-warehouse-und-ki-cologne-370005",
+      "title": "Junior Data Engineer (m/w/d) – Schwerpunkt Data Warehouse und KI",
+      "company": "OSCAR GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/oscar-gmbh/junior-data-engineer-schwerpunkt-data-warehouse-und-ki-cologne-370005",
+      "location": "Cologne",
+      "remote": false,
       "tags": [
-        "Engineering & Product",
-        "Full Time",
-        "backend"
+        "Data Processing",
+        "Data Engineer",
+        "Contract",
+        "berufseinstieg",
+        "intern",
+        "junior",
+        "júnior",
+        "sql",
+        "docker"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-20T00:40:18.000Z"
+      "published_at": "2026-12-21T15:01:05.000Z"
     },
     {
       "id": "github-backend-br-vagas-12460",
@@ -183,20 +193,20 @@
       "published_at": "2026-10-14T20:44:39Z"
     },
     {
-      "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
-      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-      "company": "ElevenLabs",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
-      "location": "Remote",
-      "remote": true,
+      "id": "arbeitnow-business-informatie-analist-backend-platform-assen-457663",
+      "title": "Business Informatie Analist Backend Platform",
+      "company": "Univé",
+      "url": "https://www.arbeitnow.nl/jobs/companies/unive/business-informatie-analist-backend-platform-assen-457663",
+      "location": "Assen, Drenthe, Nederland",
+      "remote": false,
       "tags": [
-        "Engineering & Product",
-        "Full Time",
-        "intern",
+        "IT & Data",
+        "Experienced",
+        "fulltime fixed term",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-20T00:40:18.000Z"
+      "published_at": "2026-12-21T03:31:36.000Z"
     },
     {
       "id": "github-backend-br-vagas-12453",
@@ -216,6 +226,22 @@
       ],
       "source": "github",
       "published_at": "2026-10-14T20:34:32Z"
+    },
+    {
+      "id": "arbeitnow-it-specialist-backend-platform-assen-100838",
+      "title": "IT Specialist Backend Platform",
+      "company": "Univé",
+      "url": "https://www.arbeitnow.nl/jobs/companies/unive/it-specialist-backend-platform-assen-100838",
+      "location": "Assen, Drenthe, Nederland",
+      "remote": false,
+      "tags": [
+        "IT & Data",
+        "Experienced",
+        "fulltime fixed term",
+        "backend"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-21T03:31:36.000Z"
     },
     {
       "id": "github-backend-br-vagas-12444",
@@ -242,6 +268,25 @@
       "published_at": "2026-10-13T19:51:25Z"
     },
     {
+      "id": "arbeitnow-junior-data-automation-engineer-paris-56956",
+      "title": "Junior Data & Automation Engineer",
+      "company": "Pigment",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "Business Automation",
+        "Full Time",
+        "intern",
+        "internship",
+        "junior",
+        "júnior",
+        "sql"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-21T03:27:09.000Z"
+    },
+    {
       "id": "github-backend-br-vagas-12440",
       "title": "Full-stack Engineer React.js • UX Design • Node.js",
       "company": "Strider",
@@ -257,6 +302,25 @@
       ],
       "source": "github",
       "published_at": "2026-10-07T14:02:31Z"
+    },
+    {
+      "id": "arbeitnow-internship-software-engineer-back-fullstack-paris-265598",
+      "title": "Internship - Software Engineer (Back, Fullstack)",
+      "company": "Pigment",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pigment/internship-software-engineer-back-fullstack-paris-265598",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "Engineering",
+        "Internship",
+        "intern",
+        "internship",
+        "postgresql",
+        "docker",
+        "backend"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-21T03:27:09.000Z"
     },
     {
       "id": "github-backend-br-vagas-12432",
@@ -280,6 +344,25 @@
       "published_at": "2026-09-23T17:03:05Z"
     },
     {
+      "id": "arbeitnow-data-scientist-internship-paris-43380",
+      "title": "Data Scientist Internship",
+      "company": "Pigment",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pigment/data-scientist-internship-paris-43380",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "Engineering",
+        "Internship",
+        "intern",
+        "internship",
+        "postgresql",
+        "docker",
+        "backend"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-21T03:27:09.000Z"
+    },
+    {
       "id": "github-backend-br-vagas-12245",
       "title": "Full-stack Engineer",
       "company": "",
@@ -300,6 +383,24 @@
       ],
       "source": "github",
       "published_at": "2026-05-25T16:54:47Z"
+    },
+    {
+      "id": "arbeitnow-python-backend-engineer-amsterdam-166235",
+      "title": "Python Backend Engineer",
+      "company": "Teampicnic",
+      "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/python-backend-engineer-amsterdam-166235",
+      "location": "Amsterdam",
+      "remote": false,
+      "tags": [
+        "Engineering",
+        "intern",
+        "postgresql",
+        "sql",
+        "docker",
+        "backend"
+      ],
+      "source": "arbeitnow",
+      "published_at": "2026-12-20T03:55:36.000Z"
     }
   ]
 }
