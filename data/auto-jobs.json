@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T17:47:49.950Z",
-  "count": 11,
+  "updated_at": "2026-12-23T17:40:58.612Z",
+  "count": 9,
   "filters": {
     "remoteOnly": false,
     "keywords": [
@@ -68,20 +68,20 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-software-engineer-backend-paris-221560",
-      "title": "Software Engineer, Backend",
-      "company": "Mistral.ai",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/software-engineer-backend-paris-221560",
-      "location": "Paris",
+      "id": "arbeitnow-functioneel-applicatiebeheerder-backend-platform-assen-427738",
+      "title": "Functioneel applicatiebeheerder Backend Platform",
+      "company": "Univé",
+      "url": "https://www.arbeitnow.nl/jobs/companies/unive/functioneel-applicatiebeheerder-backend-platform-assen-427738",
+      "location": "Assen, Drenthe, Nederland",
       "remote": false,
       "tags": [
-        "Engineering & Infra",
-        "Full Time",
-        "intern",
+        "IT & Data",
+        "Experienced",
+        "fulltime fixed term",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-22T15:40:18.000Z"
+      "published_at": "2026-12-23T09:31:29.000Z"
     },
     {
       "id": "github-backend-br-vagas-12508",
@@ -108,26 +108,6 @@
       "published_at": "2026-12-09T18:59:28Z"
     },
     {
-      "id": "arbeitnow-junior-business-data-analyst-alkmaar-83932",
-      "title": "Junior Business Data Analyst",
-      "company": "Cefetra Group BV",
-      "url": "https://www.arbeitnow.nl/jobs/companies/cefetra-group-bv/junior-business-data-analyst-alkmaar-83932",
-      "location": "Alkmaar, Noord-Holland, Netherlands",
-      "remote": false,
-      "tags": [
-        "Royal Ingredients Group B.V.",
-        "Entry",
-        "parttime fixed term",
-        "intern",
-        "internship",
-        "junior",
-        "júnior",
-        "sql"
-      ],
-      "source": "arbeitnow",
-      "published_at": "2026-12-21T18:31:54.000Z"
-    },
-    {
       "id": "github-backend-br-vagas-12507",
       "title": "AI Engineer Jr. · Python & AI Agents na hsnlabs",
       "company": "",
@@ -150,23 +130,6 @@
       ],
       "source": "github",
       "published_at": "2026-12-09T18:59:26Z"
-    },
-    {
-      "id": "arbeitnow-backend-engineer-genai-platform-amsterdam-15179",
-      "title": "Backend Engineer, GenAI Platform",
-      "company": "DPG Media",
-      "url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/backend-engineer-genai-platform-amsterdam-15179",
-      "location": "Amsterdam, Noord-Holland, Nederland",
-      "remote": false,
-      "tags": [
-        "Tech - Publishing Product & DPG Network - DPG Network",
-        "AI & Monetiz",
-        "Mid",
-        "fulltime permanent",
-        "backend"
-      ],
-      "source": "arbeitnow",
-      "published_at": "2026-12-21T18:31:54.000Z"
     },
     {
       "id": "github-backend-br-vagas-12460",
