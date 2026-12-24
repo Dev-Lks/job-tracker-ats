@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:40:58.612Z",
+  "updated_at": "2026-12-24T17:29:59.935Z",
   "count": 9,
   "filters": {
     "remoteOnly": false,
@@ -68,20 +68,19 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-functioneel-applicatiebeheerder-backend-platform-assen-427738",
-      "title": "Functioneel applicatiebeheerder Backend Platform",
-      "company": "Univé",
-      "url": "https://www.arbeitnow.nl/jobs/companies/unive/functioneel-applicatiebeheerder-backend-platform-assen-427738",
-      "location": "Assen, Drenthe, Nederland",
+      "id": "arbeitnow-data-backend-software-engineer-parsdorf-bavaria-245056",
+      "title": "Data & Backend Software Engineer (f/m/d)",
+      "company": "isaraerospace",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-backend-software-engineer-parsdorf-bavaria-245056",
+      "location": "Parsdorf, Bavaria",
       "remote": false,
       "tags": [
-        "IT & Data",
-        "Experienced",
-        "fulltime fixed term",
+        "Ground Systems",
+        "java",
         "backend"
       ],
       "source": "arbeitnow",
-      "published_at": "2026-12-23T09:31:29.000Z"
+      "published_at": "2026-12-24T03:55:38.000Z"
     },
     {
       "id": "github-backend-br-vagas-12508",
