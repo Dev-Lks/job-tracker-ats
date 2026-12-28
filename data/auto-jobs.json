@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T17:13:35.470Z",
-  "count": 9,
+  "updated_at": "2026-12-28T21:17:30.498Z",
+  "count": 8,
   "filters": {
     "remoteOnly": false,
     "keywords": [
@@ -67,24 +67,6 @@
     ]
   },
   "jobs": [
-    {
-      "id": "arbeitnow-software-engineer-java-london-385307",
-      "title": "Software Engineer  (Java)",
-      "company": "Arq",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/arq/software-engineer-java-london-385307",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Engineering",
-        "Full Time",
-        "java",
-        "spring",
-        "spring boot",
-        "backend"
-      ],
-      "source": "arbeitnow",
-      "published_at": "2026-12-27T09:40:20.000Z"
-    },
     {
       "id": "github-backend-br-vagas-12508",
       "title": "Estágio em Engenharia de IA · Python na hsnlabs",
