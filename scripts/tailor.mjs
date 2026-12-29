@@ -50,15 +50,24 @@ export function rankJob(j, profile) {
 }
 
 export function buildSummary(profile, job, lang = "pt") {
-  const jd = [job.title, job.company, (job.tags || []).join(", ")].join(" ");
-  const kws = keywords(jd, 12).slice(0, 6).join(", ");
+  const strip = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const jd = strip([job.title, job.company, (job.tags || []).join(" ")].join(" "));
+  const pool = [...new Set([...(profile.languages || []), ...(profile.skills || [])])];
+  const matched = pool.filter((sk) => {
+    const k = strip(sk);
+    if (!k) return false;
+    // Match short terms as whole words to avoid false hits
+    if (k.length <= 3) return new RegExp(`(^|[^a-z0-9+#])${k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z0-9+#]|$)`).test(jd);
+    return jd.includes(k);
+  });
+  const top = (matched.length ? matched : (profile.languages || []).slice(0, 3)).slice(0, 5).join(", ");
   const role = job.title || (lang === "en" ? "this role" : "a vaga");
   if (lang === "en") {
     const base = profile.base_summary_en || profile.summary_en || profile.summary;
-    return `${base} Aligned with ${role}${job.company ? " at " + job.company : ""}, with hands-on experience in ${kws}.`;
+    return `${base} Aligned with ${role}${job.company ? " at " + job.company : ""}, bringing hands-on experience in ${top}.`;
   }
   const base = profile.base_summary || profile.summary;
-  return `${base} Alinhado a ${role}${job.company ? " na " + job.company : ""}, com experiência prática em ${kws}.`;
+  return `${base} Alinhado a ${role}${job.company ? " na " + job.company : ""}, com experiência prática em ${top}.`;
 }
 
 const HEADERS = {
