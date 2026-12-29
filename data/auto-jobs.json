@@ -1,11 +1,13 @@
 {
-  "updated_at": "2026-12-28T21:17:30.498Z",
-  "count": 8,
+  "updated_at": "2026-12-29T14:49:32.760Z",
+  "count": 7,
   "filters": {
-    "remoteOnly": false,
+    "remoteOnly": true,
     "keywords": [
       "estágio",
       "estagio",
+      "estagiário",
+      "estagiario",
       "intern",
       "internship",
       "trainee",
@@ -14,28 +16,18 @@
       "jr",
       "entry-level",
       "entry level",
+      "early career",
       "java",
       "spring",
       "spring boot",
       "springboot",
       "jpa",
       "hibernate",
+      "quarkus",
+      "kotlin",
       "maven",
       "gradle",
-      "junit",
-      "postgresql",
-      "sql",
-      "docker",
-      "backend",
-      "back-end",
-      "back end",
-      "api rest",
-      "microsserviços",
-      "home office",
-      "remoto",
-      "remota",
-      "híbrido",
-      "hibrido"
+      "junit"
     ],
     "exclude": [
       "senior",
@@ -46,6 +38,7 @@
       "lead",
       "manager",
       "pleno",
+      "pl",
       "mid-level",
       "mid level",
       "director",
@@ -57,10 +50,17 @@
       "gerente",
       "architect",
       "arquiteto",
-      "especialista"
+      "especialista",
+      "specialist",
+      "coordenador",
+      "coordinator",
+      "tech lead",
+      "supervisor",
+      "master"
     ],
     "sources": [
       "github",
+      "gupy",
       "remotive",
       "arbeitnow",
       "adzuna"
@@ -68,90 +68,21 @@
   },
   "jobs": [
     {
-      "id": "github-backend-br-vagas-12508",
-      "title": "Estágio em Engenharia de IA · Python na hsnlabs",
-      "company": "",
-      "url": "https://github.com/backend-br/vagas/issues/12508",
-      "location": "Estagiário · Remoto",
+      "id": "gupy-13054574",
+      "title": "Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)",
+      "company": "Montreal | Tecnologia e Inovação",
+      "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwNTQ1NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "location": "Remoto",
       "remote": true,
       "tags": [
-        "Estagiário",
-        "Python",
+        "Exclusiva PcD",
         "Remoto",
-        "Testes automatizados",
-        "SQL",
-        "Git",
-        "Docker",
-        "Contrato",
-        "estágio",
-        "estagio",
-        "sql",
-        "docker"
+        "java",
+        "spring",
+        "spring boot"
       ],
-      "source": "github",
-      "published_at": "2026-12-09T18:59:28Z"
-    },
-    {
-      "id": "github-backend-br-vagas-12507",
-      "title": "AI Engineer Jr. · Python & AI Agents na hsnlabs",
-      "company": "",
-      "url": "https://github.com/backend-br/vagas/issues/12507",
-      "location": "",
-      "remote": true,
-      "tags": [
-        "PJ",
-        "Júnior",
-        "Python",
-        "Testes automatizados",
-        "PostgreSQL",
-        "SQL",
-        "Git",
-        "Docker",
-        "junior",
-        "júnior",
-        "jr",
-        "postgresql"
-      ],
-      "source": "github",
-      "published_at": "2026-12-09T18:59:26Z"
-    },
-    {
-      "id": "github-backend-br-vagas-12460",
-      "title": "Early Career Software Engineer, People with Disabilities na Google",
-      "company": "Google",
-      "url": "https://github.com/backend-br/vagas/issues/12460",
-      "location": "",
-      "remote": false,
-      "tags": [
-        "JavaScript",
-        "Python",
-        "Java",
-        "C++",
-        "verificada",
-        "formato-sugerido",
-        "java"
-      ],
-      "source": "github",
-      "published_at": "2026-10-14T20:44:39Z"
-    },
-    {
-      "id": "github-backend-br-vagas-12453",
-      "title": "Software Engineer, Early Career (For Women in Tech Candidates) na Google",
-      "company": "Google",
-      "url": "https://github.com/backend-br/vagas/issues/12453",
-      "location": "",
-      "remote": false,
-      "tags": [
-        "JavaScript",
-        "Python",
-        "Java",
-        "C++",
-        "verificada",
-        "formato-sugerido",
-        "java"
-      ],
-      "source": "github",
-      "published_at": "2026-10-14T20:34:32Z"
+      "source": "gupy",
+      "published_at": "2026-12-21T19:39:04.661Z"
     },
     {
       "id": "github-backend-br-vagas-12444",
@@ -178,64 +109,82 @@
       "published_at": "2026-10-13T19:51:25Z"
     },
     {
-      "id": "github-backend-br-vagas-12440",
-      "title": "Full-stack Engineer React.js • UX Design • Node.js",
-      "company": "Strider",
-      "url": "https://github.com/backend-br/vagas/issues/12440",
+      "id": "gupy-12924173",
+      "title": "Estágio em Qualidade (QA) - Vaga afirmativa para pessoas negras",
+      "company": "WayCarbon",
+      "url": "https://waycarbon.gupy.io/job/eyJqb2JJZCI6MTI5MjQxNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "location": "Remoto",
       "remote": true,
       "tags": [
-        "Node.js",
+        "Estágio",
         "Remoto",
-        "verificada",
-        "formato-sugerido",
-        "remoto"
+        "java"
       ],
-      "source": "github",
-      "published_at": "2026-10-07T14:02:31Z"
+      "source": "gupy",
+      "published_at": "2026-12-10T13:31:11.638Z"
     },
     {
-      "id": "github-backend-br-vagas-12432",
-      "title": "Back-end developer Net-",
-      "company": "Strider",
-      "url": "https://github.com/backend-br/vagas/issues/12432",
+      "id": "gupy-12836993",
+      "title": "Analista de Sistemas (Desenvolvedor Java) Júnior",
+      "company": "DANIEL",
+      "url": "https://daniel-ip.gupy.io/job/eyJqb2JJZCI6MTI4MzY5OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "location": "Remoto",
       "remote": true,
       "tags": [
-        ".NET",
         "Remoto",
-        "SQL",
-        "C#",
-        "verificada",
-        "formato-sugerido",
-        "sql",
-        "back-end",
-        "remoto"
+        "java",
+        "spring",
+        "spring boot",
+        "hibernate",
+        "kotlin"
       ],
-      "source": "github",
-      "published_at": "2026-09-23T17:03:05Z"
+      "source": "gupy",
+      "published_at": "2026-11-04T19:53:10.902Z"
     },
     {
-      "id": "github-backend-br-vagas-12245",
-      "title": "Full-stack Engineer",
-      "company": "",
-      "url": "https://github.com/backend-br/vagas/issues/12245",
-      "location": "Remoto · ASP",
+      "id": "gupy-11415452",
+      "title": "Desenvolvedor(a) Backend ou Frontend (Vaga afirmativa para Pessoa com Deficiência - PCD)",
+      "company": "Clicksign",
+      "url": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTE0MTU0NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "location": "Remoto",
       "remote": true,
       "tags": [
-        ".NET",
+        "Exclusiva PcD",
         "Remoto",
-        "AWS",
-        "SQL",
-        "Git",
-        "ASP",
-        "CI/CD",
-        "verificada",
-        "sql",
-        "remoto"
+        "java"
       ],
-      "source": "github",
-      "published_at": "2026-05-25T16:54:47Z"
+      "source": "gupy",
+      "published_at": "2026-06-02T14:14:10.300Z"
+    },
+    {
+      "id": "gupy-11357264",
+      "title": "Visagio Talentos - Estágio: Desenvolvedor(a) de Software",
+      "company": "v(dev)",
+      "url": "https://vdev.gupy.io/job/eyJqb2JJZCI6MTEzNTcyNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "location": "Remoto",
+      "remote": true,
+      "tags": [
+        "Remoto",
+        "spring",
+        "springboot",
+        "kotlin"
+      ],
+      "source": "gupy",
+      "published_at": "2026-05-25T17:55:42.459Z"
+    },
+    {
+      "id": "gupy-5364404",
+      "title": "Desenvolvedor BackEnd Java Jr",
+      "company": "VENHA SER #SANGUELARANJA 🧡🚀",
+      "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6NTM2NDQwNCwic291cmNlIjoiZ3VweV9wb3J0YWwifQ==",
+      "location": "Remoto · São Paulo, São Paulo",
+      "remote": true,
+      "tags": [
+        "Remoto",
+        "java"
+      ],
+      "source": "gupy",
+      "published_at": "2023-08-31T20:47:39.673Z"
     }
   ]
 }
