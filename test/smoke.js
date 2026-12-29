@@ -93,6 +93,26 @@ ok(got.startsWith('"title","company","status"'), "exportCSV gera cabeçalho");
   ok(b1 && b1.source === "linkedin", "botKeep aprova vaga tech válida");
   ok(sc.botKeep({ title: "Office Assistant", url: "https://x/2", tags: ["admin"] }) === null, "botKeep barra não-tech");
   ok(sc.botKeep({ title: "Estágio React" }) === null, "botKeep exige URL");
+  // Gupy SSR (__NEXT_DATA__) + filtro combinado stack × nível
+  const gupyHtml = `<html><script id="__NEXT_DATA__" type="application/json">${JSON.stringify({
+    props: { pageProps: { initialJobList: { pagination: { total: 1, limit: 12, offset: 0 }, data: [
+      { id: 99, name: "Estágio Backend Java", careerPageName: "Empresa X", jobUrl: "https://x.gupy.io/job/99?src=portal", workplaceType: "remote", type: "vacancy_type_internship", disabilities: false, publishedDate: "2026-12-20T00:00:00Z", description: "<p>Spring Boot e PostgreSQL</p>" }
+    ] } } }
+  })}</script></html>`;
+  const gp = sc.parseGupyNextData(gupyHtml);
+  ok(gp.jobs.length === 1 && gp.total === 1, "parseGupyNextData extrai jobs e total");
+  const gn = sc.normalizeGupy(gp.jobs[0]);
+  ok(gn.source === "gupy" && gn.remote === true && gn.id === "gupy-99" && gn.url === "https://x.gupy.io/job/99" && gn.tags.includes("Estágio"), "normalizeGupy OK");
+  const gnPcd = sc.normalizeGupy({ id: 100, name: "Dev Java Jr (Exclusiva PcD)", careerPageName: "Y", jobUrl: "https://y.gupy.io/job/100", workplaceType: "remote", disabilities: true, description: "Java 21" });
+  ok(gnPcd.tags.includes("Exclusiva PcD"), "normalizeGupy marca vaga exclusiva PcD");
+  const gnOpen = sc.normalizeGupy({ id: 101, name: "Dev Java Jr", careerPageName: "Z", jobUrl: "https://z.gupy.io/job/101", workplaceType: "remote", disabilities: true, description: "Java 21" });
+  ok(!gnOpen.tags.includes("Exclusiva PcD"), "normalizeGupy não marca vaga geral com disabilities=true como exclusiva PcD");
+  sc.loadConfig();
+  ok(sc.matchesProfile("Dev Java Junior", "CLT Remoto Spring") === true, "matchesProfile aprova Java Jr");
+  ok(sc.matchesProfile("Estágio em Engenharia de IA", "Python SQL Docker") === false, "matchesProfile barra estágio sem Java");
+  ok(sc.matchesProfile("Back-end developer .NET", "C# SQL") === false, "matchesProfile barra .NET");
+  ok(sc.matchesProfile("Desenvolvedor Java Especialista", "Spring Boot") === false, "matchesProfile barra Especialista");
+  ok(sc.matchesProfile("Desenvolvedor Java Pleno", "Spring Boot") === false, "matchesProfile barra Pleno");
   sc.configure(); // volta pros defaults
   // tailor: rank + CV adaptado
   const tl = await import("../scripts/tailor.mjs");

@@ -14,6 +14,7 @@ const CONFIG_PATH = join(ROOT, "scripts", "scrape.config.json");
 
 const REMOTIVE_URL = "https://remotive.com/api/remote-jobs?limit=100&category=";
 const ARBEITNOW_URL = "https://www.arbeitnow.com/api/job-board-api";
+const GUPY_PORTAL_URL = "https://portal.gupy.io/job-search/";
 
 export const DEFAULT_KEYWORDS = [
   "estagio", "estágio", "intern", "trainee",
@@ -41,11 +42,18 @@ export const DEFAULT_EXCLUDE = [
 ];
 
 // Filtros ativos (config file + env). configure() antes de casar.
-let ACTIVE = { keywords: DEFAULT_KEYWORDS, excludeKeywords: DEFAULT_EXCLUDE };
+let ACTIVE = {
+  keywords: DEFAULT_KEYWORDS,
+  excludeKeywords: DEFAULT_EXCLUDE,
+  stackKeywords: [],
+  levelKeywords: [],
+};
 export function configure(opts = {}) {
   ACTIVE = {
     keywords: Array.isArray(opts.keywords) && opts.keywords.length ? opts.keywords : DEFAULT_KEYWORDS,
     excludeKeywords: Array.isArray(opts.excludeKeywords) ? opts.excludeKeywords : DEFAULT_EXCLUDE,
+    stackKeywords: Array.isArray(opts.stackKeywords) ? opts.stackKeywords : [],
+    levelKeywords: Array.isArray(opts.levelKeywords) ? opts.levelKeywords : [],
   };
   return ACTIVE;
 }
@@ -57,18 +65,25 @@ export function loadConfig() {
   const cfg = {
     keywords: env.SCRAPE_KEYWORDS?.trim() ? csv(env.SCRAPE_KEYWORDS) : (file.keywords ?? DEFAULT_KEYWORDS),
     excludeKeywords: env.SCRAPE_EXCLUDE?.trim() ? csv(env.SCRAPE_EXCLUDE) : (file.excludeKeywords ?? DEFAULT_EXCLUDE),
+    stackKeywords: env.SCRAPE_STACK?.trim() ? csv(env.SCRAPE_STACK) : (Array.isArray(file.stackKeywords) ? file.stackKeywords : []),
+    levelKeywords: env.SCRAPE_LEVEL?.trim() ? csv(env.SCRAPE_LEVEL) : (Array.isArray(file.levelKeywords) ? file.levelKeywords : []),
     remoteOnly: env.SCRAPE_REMOTE_ONLY?.trim()
       ? /^(1|true|yes|sim)$/i.test(env.SCRAPE_REMOTE_ONLY.trim())
-      : (file.remoteOnly ?? false),
+      : (file.remoteOnly ?? true),
     sources: env.SCRAPE_SOURCES?.trim()
       ? csv(env.SCRAPE_SOURCES).map((s) => s.toLowerCase())
       : (file.sources ?? ["remotive", "arbeitnow"]),
     remotiveCategories: file.remotiveCategories ?? ["software-dev", "data", "devops"],
+    gupy: {
+      queries: Array.isArray(file.gupy?.queries) && file.gupy.queries.length ? file.gupy.queries : ["java", "java junior", "backend", "estagio"],
+      maxPages: Number(file.gupy?.maxPages) > 0 ? Number(file.gupy.maxPages) : 5,
+      remoteOnly: typeof file.gupy?.remoteOnly === "boolean" ? file.gupy.remoteOnly : true,
+    },
     adzuna: {
       country: file.adzuna?.country ?? "br",
-      queries: file.adzuna?.queries ?? ["estagio react", "estagio frontend", "estagio backend", "desenvolvedor junior", "estagio python", "estagio javascript"],
+      queries: file.adzuna?.queries ?? ["estagio java", "desenvolvedor java junior", "estagio backend java"],
     },
-    githubRepos: file.githubRepos ?? ["frontendbr/vagas", "backend-br/vagas", "react-brasil/vagas", "phpdevbr/vagas", "androiddevbr/vagas"],
+    githubRepos: file.githubRepos ?? ["soujava/vagas-java", "backend-br/vagas"],
     limit: Number(env.SCRAPE_LIMIT) > 0 ? Number(env.SCRAPE_LIMIT)
       : (Number(file.limit) > 0 ? Number(file.limit) : 100),
   };
@@ -108,6 +123,65 @@ function isExcluded(text) {
 // Exclusão no TÍTULO (descrição mente: "work with senior engineers" não é vaga sênior)
 export function titleBlocked(title) {
   return isExcluded(title || "");
+}
+// Portão combinado (quando stackKeywords / levelKeywords estão no config):
+// evita passar vaga .NET/React/Python solta ou vaga sem sinal de nível estágio/jr.
+export function matchesProfile(title, extraText = "") {
+  if (titleBlocked(title)) return false;
+  const full = `${title || ""} ${extraText || ""}`;
+  if (ACTIVE.stackKeywords.length && matchList(full, ACTIVE.stackKeywords).length === 0) return false;
+  if (ACTIVE.levelKeywords.length && matchList(full, ACTIVE.levelKeywords).length === 0) return false;
+  if (!ACTIVE.stackKeywords.length && !ACTIVE.levelKeywords.length) {
+    return matchesKeywords(title);
+  }
+  return true;
+}
+
+const stripHtml = (s) => String(s || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/gi, " ").replace(/\s+/g, " ").trim();
+
+// Gupy Portal SSR (__NEXT_DATA__) — funciona sem navegador e sem chave de API.
+export function parseGupyNextData(html) {
+  const m = String(html || "").match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (!m) return { jobs: [], total: 0, limit: 12 };
+  try {
+    const nd = JSON.parse(m[1]);
+    const list = nd?.props?.pageProps?.initialJobList;
+    const jobs = Array.isArray(list?.data) ? list.data : [];
+    const total = Number(list?.pagination?.total ?? jobs.length);
+    const limit = Number(list?.pagination?.limit ?? (jobs.length || 12));
+    return { jobs, total, limit };
+  } catch {
+    return { jobs: [], total: 0, limit: 12 };
+  }
+}
+
+export function normalizeGupy(item = {}) {
+  const desc = stripHtml(item.description);
+  const isIntern = item.type === "vacancy_type_internship";
+  const levelHint = isIntern ? "Estágio" : (item.type === "vacancy_type_apprentice" ? "Aprendiz" : "");
+  const isPcdOnly = /exclusiv.{0,12}pcd|afirmativ.{0,20}(pcd|defici[êe]ncia)|pessoas? com defici[êe]ncia/i.test(item.name || "");
+  const hay = [item.name, item.careerPageName, levelHint, desc].join(" ");
+  const tags = [
+    ...(levelHint ? [levelHint] : []),
+    ...(isPcdOnly ? ["Exclusiva PcD"] : []),
+    ...(item.workplaceType === "remote" ? ["Remoto"] : []),
+    ...matchList(hay, ACTIVE.stackKeywords.length ? ACTIVE.stackKeywords : ACTIVE.keywords),
+  ];
+  const locParts = [item.city, item.state].filter(Boolean);
+  const loc = item.workplaceType === "remote"
+    ? (locParts.length ? `Remoto · ${locParts.join(", ")}` : "Remoto")
+    : (locParts.join(", ") || item.country || "");
+  return {
+    id: `gupy-${item.id ?? strip(item.name).slice(0, 40)}`,
+    title: String(item.name || "Sem título").trim(),
+    company: String(item.careerPageName || "").trim(),
+    url: String(item.jobUrl || "").split("?")[0],
+    location: loc,
+    remote: item.workplaceType === "remote",
+    tags: [...new Set(tags)].slice(0, 12),
+    source: "gupy",
+    published_at: String(item.publishedDate || ""),
+  };
 }
 
 // Aplica remoteOnly + limit (usado no main e nos testes)
@@ -231,6 +305,9 @@ export function githubKeep(n) {
   const labels = (n._labels || []).join(" ").toLowerCase();
   const blocked = GH_LEVEL_BLOCK.some((k) => labels.includes(k)) || titleBlocked(n.title);
   if (blocked) return false;
+  if (ACTIVE.stackKeywords.length || ACTIVE.levelKeywords.length) {
+    return matchesProfile(n.title, labels);
+  }
   if (GH_LEVEL_OK.some((k) => labels.includes(k))) return true;
   return matchesKeywords([n.title, (n.tags || []).join(" ")].join(" "));
 }
@@ -263,12 +340,26 @@ export function normalizeArbeitnow(item = {}) {
 }
 
 async function fetchJSON(url) {
-  const headers = { "User-Agent": "job-tracker-ats/1.0", Accept: "application/vnd.github+json" };
-  const tok = (process.env.GH_TOKEN || process.env.GITHUB_TOKEN || "").trim();
-  if (tok) headers.Authorization = `Bearer ${tok}`;
+  const headers = { "User-Agent": "job-tracker-ats/1.0", Accept: "application/json" };
+  if (url.startsWith("https://api.github.com/")) {
+    headers.Accept = "application/vnd.github+json";
+    const tok = (process.env.GH_TOKEN || process.env.GITHUB_TOKEN || "").trim();
+    if (tok) headers.Authorization = `Bearer ${tok}`;
+  }
   const res = await fetch(url, { headers });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
+}
+
+async function fetchHTML(url) {
+  const res = await fetch(url, {
+    headers: {
+      "User-Agent": "Mozilla/5.0 (compatible; job-tracker-ats/1.0)",
+      Accept: "text/html,application/xhtml+xml",
+    },
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.text();
 }
 
 async function main() {
@@ -295,6 +386,43 @@ async function main() {
     console.log(`github: ${kept} filtradas de ${raw} issues (${cfg.githubRepos.length} repos)`);
   }
 
+  // Gupy Portal via SSR (__NEXT_DATA__) — grátis, sem browser e sem chave
+  if (cfg.sources.includes("gupy")) {
+    let raw = 0, kept = 0;
+    const gSeen = new Set();
+    for (const q of cfg.gupy.queries) {
+      for (let page = 1; page <= cfg.gupy.maxPages; page++) {
+        try {
+          const wp = cfg.gupy.remoteOnly ? "&workplaceTypes[]=remote" : "";
+          const url = `${GUPY_PORTAL_URL}term=${encodeURIComponent(q)}${wp}&page=${page}`;
+          const html = await fetchHTML(url);
+          const { jobs: list, total, limit } = parseGupyNextData(html);
+          if (!list.length) break;
+          for (const item of list) {
+            if (!item || gSeen.has(item.id)) continue;
+            gSeen.add(item.id);
+            raw++;
+            const job = normalizeGupy(item);
+            const extra = [
+              item.type === "vacancy_type_internship" ? "estagio" : "",
+              job.tags.join(" "),
+              stripHtml(item.description).slice(0, 1200),
+            ].join(" ");
+            if (matchesProfile(job.title, extra)) {
+              all.push(job);
+              kept++;
+            }
+          }
+          if (page * limit >= total) break;
+        } catch (e) {
+          console.error(`gupy/${q} p${page} falhou: ${e.message} — seguindo`);
+          break;
+        }
+      }
+    }
+    console.log(`gupy: ${kept} filtradas de ${raw} vagas (${cfg.gupy.queries.length} queries)`);
+  }
+
   if (cfg.sources.includes("remotive")) try {
     const cats = cfg.remotiveCategories.length ? cfg.remotiveCategories : ["software-dev"];
     let raw = [];
@@ -312,7 +440,7 @@ async function main() {
     for (const j of raw) {
       // título precisa carregar o sinal (nível ou tech); tags sozinhas geram lixo ("Office Assistant")
       const techHay = [j.title, j.category, (j.tags || []).join(" ")].join(" ");
-      if (matchesKeywords(j.title) && matchesTech(techHay) && !titleBlocked(j.title)) {
+      if (matchesProfile(j.title, [j.category, (j.tags || []).join(" ")].join(" ")) && matchesTech(techHay)) {
         all.push(normalizeRemotive(j));
         kept++;
       }
@@ -328,7 +456,7 @@ async function main() {
     let kept = 0;
     for (const it of raw) {
       const techHay = [it.title, (it.tags || []).join(" ")].join(" ");
-      if (matchesKeywords(it.title) && matchesTech(techHay) && !titleBlocked(it.title)) {
+      if (matchesProfile(it.title, (it.tags || []).join(" ")) && matchesTech(techHay)) {
         all.push(normalizeArbeitnow(it));
         kept++;
       }
@@ -360,7 +488,8 @@ async function main() {
       }
       let kept = 0;
       for (const r of raw) {
-        if (matchesKeywords(r.title) && matchesTech([r.title, r.category?.label].join(" ")) && !titleBlocked(r.title)) {
+        const extra = [r.category?.label, stripHtml(r.description).slice(0, 600)].join(" ");
+        if (matchesProfile(r.title, extra) && matchesTech([r.title, r.category?.label].join(" "))) {
           all.push(normalizeAdzuna(r));
           kept++;
         }

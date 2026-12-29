@@ -1,23 +1,45 @@
 {
-  "_comment": "Filtros do scraper (scripts/scrape.mjs) focados em Estágio / Júnior Backend Java. Edite e rode 'node scripts/scrape.mjs' ou dispare o workflow.",
+  "_comment": "Filtros do scraper (scripts/scrape.mjs) focados em Estágio / Júnior Backend Java remoto.",
   "keywords": [
-    "estágio", "estagio", "intern", "internship", "trainee",
-    "junior", "júnior", "jr", "entry-level", "entry level",
+    "estágio", "estagio", "estagiário", "estagiario", "intern", "internship", "trainee",
+    "junior", "júnior", "jr", "entry-level", "entry level", "early career",
+    "java", "spring", "spring boot", "springboot", "jpa", "hibernate", "quarkus", "kotlin",
+    "maven", "gradle", "junit"
+  ],
+  "stackKeywords": [
     "java", "spring", "spring boot", "springboot", "jpa", "hibernate",
-    "maven", "gradle", "junit", "postgresql", "sql", "docker",
-    "backend", "back-end", "back end", "api rest", "microsserviços",
-    "home office", "remoto", "remota", "híbrido", "hibrido"
+    "quarkus", "micronaut", "kotlin", "maven", "gradle", "junit"
+  ],
+  "levelKeywords": [
+    "estágio", "estagio", "estagiário", "estagiario", "intern", "internship", "trainee",
+    "junior", "júnior", "jr", "entry-level", "entry level", "iniciante", "early career"
   ],
   "excludeKeywords": [
     "senior", "sênior", "sr", "staff", "principal",
-    "lead", "manager", "pleno", "mid-level", "mid level",
+    "lead", "manager", "pleno", "pl", "mid-level", "mid level",
     "director", "diretor", "head", "vp", "chief", "founder",
-    "gerente", "architect", "arquiteto", "especialista"
+    "gerente", "architect", "arquiteto", "especialista", "specialist",
+    "coordenador", "coordinator", "tech lead", "supervisor", "master"
   ],
-  "remoteOnly": false,
-  "sources": ["github", "remotive", "arbeitnow", "adzuna"],
+  "remoteOnly": true,
+  "sources": ["github", "gupy", "remotive", "arbeitnow", "adzuna"],
   "remotiveCategories": ["software-dev"],
-  "githubRepos": ["soujava/vagas", "backend-br/vagas", "qa-brasil/vagas"],
+  "githubRepos": ["soujava/vagas-java", "backend-br/vagas"],
+  "gupy": {
+    "queries": ["java", "java junior", "backend", "estagio"],
+    "maxPages": 5,
+    "remoteOnly": true
+  },
+  "adzuna": {
+    "country": "br",
+    "queries": [
+      "estagio java",
+      "estagio backend java",
+      "desenvolvedor java junior",
+      "java spring boot junior",
+      "backend java estagio"
+    ]
+  },
   "botQueries": [
     "estágio java",
     "estagio backend java",
