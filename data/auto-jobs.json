@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T23:11:25.609Z",
-  "count": 6,
+  "updated_at": "2026-12-31T18:20:30.946Z",
+  "count": 8,
   "filters": {
     "remoteOnly": true,
     "keywords": [
@@ -83,6 +83,44 @@
       ],
       "source": "gupy",
       "published_at": "2026-12-21T19:39:04.661Z"
+    },
+    {
+      "id": "github-backend-br-vagas-12444",
+      "title": "Dev java junior",
+      "company": "DB1",
+      "url": "https://github.com/backend-br/vagas/issues/12444",
+      "location": "Remoto",
+      "remote": true,
+      "tags": [
+        "CLT",
+        "Júnior",
+        "Java",
+        "Remoto",
+        "MongoDB",
+        "PostgreSQL",
+        "RabbitMQ",
+        "Docker",
+        "junior",
+        "júnior",
+        "java",
+        "spring"
+      ],
+      "source": "github",
+      "published_at": "2026-10-13T19:51:25Z"
+    },
+    {
+      "id": "gupy-13044194",
+      "title": "Analista de Sustentação AEM (Java /Vue.js) | Junior (Remoto)",
+      "company": "Air Company",
+      "url": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNDQxOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "location": "Remoto",
+      "remote": true,
+      "tags": [
+        "Remoto",
+        "java"
+      ],
+      "source": "gupy",
+      "published_at": "2026-12-17T12:10:28.029Z"
     },
     {
       "id": "gupy-12924173",
