@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T18:20:30.946Z",
-  "count": 8,
+  "updated_at": "2027-01-01T18:40:18.077Z",
+  "count": 7,
   "filters": {
     "remoteOnly": true,
     "keywords": [
@@ -154,21 +154,6 @@
       ],
       "source": "gupy",
       "published_at": "2026-11-04T19:53:10.902Z"
-    },
-    {
-      "id": "gupy-11415452",
-      "title": "Desenvolvedor(a) Backend ou Frontend (Vaga afirmativa para Pessoa com Deficiência - PCD)",
-      "company": "Clicksign",
-      "url": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTE0MTU0NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-      "location": "Remoto",
-      "remote": true,
-      "tags": [
-        "Exclusiva PcD",
-        "Remoto",
-        "java"
-      ],
-      "source": "gupy",
-      "published_at": "2026-06-02T14:14:10.300Z"
     },
     {
       "id": "gupy-11357264",
